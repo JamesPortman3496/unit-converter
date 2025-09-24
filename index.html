@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <script src="index.js"></script>
+        <div class="container">
+            <div class="header-container">
+                <h1 id="heading">Metric/Imperial Unit Conversion</h1>
+                <div class="input-box">
+                    <input type="number" id="inputValue" value="20">
+                    <br>
+                    <button onclick="convertUnit()">Convert</button>
+                </div>
+            </div>
+
+            <div class="results-container">
+                <div class="result-card">
+                    <h2>Length (Meter/Feet)</h2>
+                    <p id="lengthResult"></p>
+                </div>
+                <div class="result-card">
+                    <h2>Volume (Liters/Gallons)</h2>
+                    <p id="volumeResult"></p>
+                </div>
+                <div class="result-card">
+                    <h2>Mass (Kilograms/Pounds)</h2>
+                    <p id="massResult"></p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
